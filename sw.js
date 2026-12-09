@@ -1,16 +1,16 @@
 /* The Film Cabinet — offline support.
    Keeps a copy of the app's own files on the phone so it opens with no signal.
    Your roll data is NOT stored here; it lives in the phone's app storage (IndexedDB). */
-var VERSION = 'film-cabinet-v1';
+var VERSION = 'film-cabinet-v2';
 var APP_FILES = [
   './',
   'index.html',
   'styles.css',
   'app.js',
   'manifest.webmanifest',
-  'icons/apple-touch-icon.png',
-  'icons/icon-192.png',
-  'icons/icon-512.png'
+  'apple-touch-icon.png',
+  'icon-192.png',
+  'icon-512.png'
 ];
 
 self.addEventListener('install', function (event) {
