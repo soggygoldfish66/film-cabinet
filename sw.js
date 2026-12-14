@@ -1,7 +1,7 @@
 /* The Film Cabinet — offline support.
    Keeps a copy of the app's own files on the phone so it opens with no signal.
    Your roll data is NOT stored here; it lives in the phone's app storage (IndexedDB). */
-var VERSION = 'film-cabinet-v2';
+var VERSION = 'film-cabinet-v3';
 var APP_FILES = [
   './',
   'index.html',
